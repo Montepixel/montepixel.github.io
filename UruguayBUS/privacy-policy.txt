@@ -1,9 +1,9 @@
 POLÍTICA DE PRIVACIDAD / PRIVACY POLICY /
 ПОЛИТИКА КОНФИДЕНЦИАЛЬНОСТИ / POLÍTICA DE PRIVACIDADE
 
-Aplicación / App: Bus y transporte MVD (MonteBus)
+Aplicación / App: Rumbo MVD
 Paquete Android / Android package: com.montepixelstudio.uruguay_bus
-Fecha de entrada en vigor y última actualización: 22 de agosto de 2026
+Fecha de entrada en vigor y última actualización: 9 de diciembre de 2026
 
 Contacto del responsable: MontePixel, desarrollador independiente
 Telegram: https://t.me/montepixeldev
@@ -19,7 +19,7 @@ ESPAÑOL
 
 1. Quiénes somos y alcance
 
-Bus y transporte MVD (en adelante, la «Aplicación») es desarrollada por
+Rumbo MVD (antes «Bus y transporte MVD»; en adelante, la «Aplicación») es desarrollada por
 MontePixel, un desarrollador independiente (en adelante, «nosotros»).
 
 La Aplicación es independiente y no gubernamental. No es un servicio oficial,
@@ -68,6 +68,31 @@ opciones de consentimiento, la configuración del dispositivo y sus propias
 políticas.
 
 El permiso puede retirarse en cualquier momento desde los ajustes de Android.
+
+Avisos de viaje. Solo si el usuario toca «Avisarme durante el viaje», la
+Aplicación programa notificaciones locales y, mientras dura ese viaje, usa la
+ubicación con un servicio en primer plano visible (notificación permanente)
+para avisar antes de la parada de bajada. La ubicación se compara con las
+paradas en el propio dispositivo, no se envía a ningún servidor y el servicio
+se detiene al terminar el viaje o al tocar «Dejar de avisar».
+
+Paradas favoritas y widget. Las paradas favoritas y los horarios que muestra
+el widget de la pantalla de inicio se guardan solo en el dispositivo.
+
+Informes de fallos. Si la versión instalada tiene activado el servicio Sentry
+y el usuario no desactivó «Enviar informes de fallos», se envían a Sentry el
+tipo de error, la traza técnica, la versión de la Aplicación y del sistema,
+sin dirección IP almacenada, ubicación, búsquedas ni rutas.
+
+Actualización de horarios. Una vez al día la Aplicación consulta un pequeño
+archivo de versión en nuestro proxy de Cloudflare y, si hay horarios nuevos,
+descarga la base de datos. Estas solicitudes no contienen datos del usuario;
+como en cualquier conexión, el proveedor ve la dirección IP.
+
+Mapa sin conexión. Desde la versión 2.5.0 el mapa de Montevideo y su área
+metropolitana está incluido en la Aplicación y se muestra sin conexión a
+internet. Los servidores de OpenFreeMap solo se usan si el mapa incluido no
+puede cargarse.
 La funcionalidad basada en ubicación quedará limitada, pero todavía podrán
 seleccionarse puntos manualmente.
 
@@ -174,7 +199,8 @@ tratan datos bajo sus propias condiciones y políticas:
   prevención del fraude. https://policies.google.com/privacy
 - Cloudflare Workers y Durable Objects: entrega, protección, limitación de carga
   y caché compartida del proxy. https://www.cloudflare.com/privacypolicy/
-- OpenFreeMap / Hyperknot Software Kft.: estilos y teselas del mapa en línea.
+- OpenFreeMap / Hyperknot Software Kft.: estilos y teselas del mapa en línea
+  (solo si el mapa incluido en la Aplicación no puede cargarse).
   https://openfreemap.org/privacy/
 - OpenStreetMap Foundation / Nominatim: búsqueda de lugares y datos cartográficos.
   https://osmfoundation.org/wiki/Privacy_Policy
@@ -271,7 +297,7 @@ ENGLISH
 
 1. Controller, scope and status
 
-Bus y transporte MVD / MonteBus (the “App”) is provided by MontePixel, an
+Rumbo MVD (formerly “Bus y transporte MVD”; the “App”) is provided by MontePixel, an
 independent developer (“we”, “us”). Contact: https://t.me/montepixeldev.
 
 The App is independent and non-governmental. It is not an official service, does
@@ -295,6 +321,30 @@ routing service listed below. We do not deliberately add GPS location, trip
 points or selected routes to AdMob ad requests. Google and its partners may
 still process information according to the user's consent choices, device
 settings and their own policies.
+
+Trip alerts. Only when the user taps “Alert me during the trip”, the App
+schedules local notifications and, for the duration of that trip, uses
+location through a visible foreground service (persistent notification) to
+warn before the stop where the user gets off. Location is compared with stops
+on the device, is not sent to any server, and the service stops at the end of
+the trip or when the user taps “Stop alerts”.
+
+Favourite stops and widget. Favourite stops and the departure times shown by
+the home-screen widget are stored only on the device.
+
+Crash reports. If the installed build has Sentry enabled and the user did not
+turn off “Send crash reports”, the error type, technical stack trace,
+App and OS version are sent to Sentry, without stored IP address, location,
+searches or routes.
+
+Timetable updates. Once a day the App reads a small version file from our
+Cloudflare proxy and downloads a new timetable database when one is
+published. These requests contain no user data; as with any connection, the
+provider sees the IP address.
+
+Offline map. Since version 2.5.0 the map of Montevideo and its metropolitan
+area is included in the App and works without an internet connection.
+OpenFreeMap servers are used only if the included map cannot be loaded.
 
 Search. A place search sends the typed query, requested language and Montevideo/
 Uruguay bounds to the configured proxy, which may forward it to OpenStreetMap
@@ -362,7 +412,8 @@ withdrawn without affecting earlier lawful processing.
 - Cloudflare Workers and Durable Objects — proxy delivery, protection, upstream
   rate limiting and shared response caching:
   https://www.cloudflare.com/privacypolicy/
-- OpenFreeMap / Hyperknot Software Kft. — online map styles and tiles:
+- OpenFreeMap / Hyperknot Software Kft. — online map styles and tiles (only if
+  the map included in the App cannot be loaded):
   https://openfreemap.org/privacy/
 - OpenStreetMap Foundation / Nominatim — map data and place search:
   https://osmfoundation.org/wiki/Privacy_Policy
@@ -426,7 +477,7 @@ date will be published and material changes may also be announced in the App.
 
 1. Оператор, область действия и статус приложения
 
-Приложение «Транспорт Монтевидео» / MonteBus предоставляет MontePixel —
+Приложение Rumbo MVD (ранее «Транспорт Монтевидео») предоставляет MontePixel —
 независимый разработчик («мы»). Контакт: https://t.me/montepixeldev.
 
 Это независимое негосударственное приложение. Оно не является официальным
@@ -452,6 +503,30 @@ date will be published and material changes may also be announced in the App.
 или выбранный маршрут в рекламные запросы AdMob. При этом Google и его партнёры
 могут обрабатывать сведения в соответствии с выбором согласия, настройками
 устройства и собственными политиками.
+
+Уведомления в пути. Только если пользователь нажал «Уведомлять в пути»,
+приложение планирует локальные уведомления и на время этой поездки использует
+геолокацию через видимую службу переднего плана (постоянное уведомление),
+чтобы предупредить перед остановкой выхода. Местоположение сравнивается с
+остановками на самом устройстве, никуда не отправляется, а служба
+останавливается в конце поездки или по кнопке «Отключить уведомления».
+
+Избранные остановки и виджет. Избранные остановки и время отправлений,
+которое показывает виджет главного экрана, хранятся только на устройстве.
+
+Отчёты о сбоях. Если в установленной сборке включён сервис Sentry и
+пользователь не отключил «Отправлять отчёты о сбоях», в Sentry передаются тип ошибки, техническая
+трассировка, версии приложения и системы — без сохранения IP-адреса, без
+местоположения, поисковых запросов и маршрутов.
+
+Обновление расписания. Раз в сутки приложение запрашивает небольшой файл
+версии у нашего прокси в Cloudflare и при наличии нового расписания скачивает
+базу данных. Эти запросы не содержат данных пользователя; как при любом
+соединении, провайдер видит IP-адрес.
+
+Офлайн-карта. С версии 2.5.0 карта Монтевидео и пригородов встроена в
+приложение и работает без интернета. Серверы OpenFreeMap используются, только
+если встроенную карту не удалось загрузить.
 
 Поиск. При поиске места введённый текст, язык и ограничения поиска по
 Монтевидео/Уругваю передаются настроенному прокси, который может отправить их
@@ -520,7 +595,8 @@ https://policies.google.com/technologies/ads?hl=ru
   мошенничества: https://policies.google.com/privacy?hl=ru
 - Cloudflare Workers и Durable Objects — доставка и защита прокси, ограничение
   нагрузки и общий кэш ответов: https://www.cloudflare.com/privacypolicy/
-- OpenFreeMap / Hyperknot Software Kft. — стили и тайлы онлайн-карты:
+- OpenFreeMap / Hyperknot Software Kft. — стили и тайлы онлайн-карты (только
+  если встроенную карту не удалось загрузить):
   https://openfreemap.org/privacy/
 - OpenStreetMap Foundation / Nominatim — картографические данные и поиск мест:
   https://osmfoundation.org/wiki/Privacy_Policy
@@ -587,7 +663,7 @@ PORTUGUÊS
 
 1. Controlador, escopo e condição do aplicativo
 
-Ônibus e transporte MVD / MonteBus (o “Aplicativo”) é fornecido pela MontePixel,
+Rumbo MVD (antes “Ônibus e transporte MVD”; o “Aplicativo”) é fornecido pela MontePixel,
 um desenvolvedor independente (“nós”). Contato: https://t.me/montepixeldev.
 
 O Aplicativo é independente e não governamental. Não é um serviço oficial, não
@@ -612,6 +688,31 @@ adicionamos deliberadamente localização GPS, pontos ou rota escolhida às
 solicitações de anúncio do AdMob. Google e seus parceiros ainda podem tratar
 informações conforme as escolhas de consentimento, configurações do aparelho e
 suas próprias políticas.
+
+Avisos de viagem. Somente se o usuário tocar em “Avisar durante a viagem”, o
+Aplicativo agenda notificações locais e, durante essa viagem, usa a
+localização por um serviço em primeiro plano visível (notificação permanente)
+para avisar antes da parada de descida. A localização é comparada com as
+paradas no próprio dispositivo, não é enviada a nenhum servidor e o serviço
+para ao fim da viagem ou ao tocar em “Parar avisos”.
+
+Paradas favoritas e widget. As paradas favoritas e os horários exibidos pelo
+widget da tela inicial ficam apenas no dispositivo.
+
+Relatórios de falhas. Se a versão instalada tiver o Sentry ativado e o
+usuário não desativou “Enviar relatórios de falhas”, são enviados ao Sentry o
+tipo de erro, o rastreamento técnico e as versões do Aplicativo e do sistema,
+sem endereço IP armazenado, localização, buscas ou rotas.
+
+Atualização de horários. Uma vez por dia o Aplicativo consulta um pequeno
+arquivo de versão no nosso proxy da Cloudflare e baixa a nova base de dados
+quando publicada. Essas solicitações não contêm dados do usuário; como em
+qualquer conexão, o provedor vê o endereço IP.
+
+Mapa offline. Desde a versão 2.5.0 o mapa de Montevidéu e da região
+metropolitana está incluído no Aplicativo e funciona sem internet. Os
+servidores do OpenFreeMap são usados apenas se o mapa incluído não puder ser
+carregado.
 
 Busca. A busca de lugar envia o texto, idioma e limites de Montevidéu/Uruguai ao
 proxy configurado, que pode encaminhar a consulta ao Nominatim do OpenStreetMap.
@@ -679,7 +780,8 @@ retirada do consentimento não afeta o tratamento anterior lícito.
   https://policies.google.com/privacy?hl=pt-BR
 - Cloudflare Workers e Durable Objects — entrega e proteção do proxy, limitação
   de carga e cache compartilhado: https://www.cloudflare.com/privacypolicy/
-- OpenFreeMap / Hyperknot Software Kft. — estilos e blocos do mapa online:
+- OpenFreeMap / Hyperknot Software Kft. — estilos e blocos do mapa online
+  (apenas se o mapa incluído no Aplicativo não puder ser carregado):
   https://openfreemap.org/privacy/
 - OpenStreetMap Foundation / Nominatim — dados cartográficos e busca:
   https://osmfoundation.org/wiki/Privacy_Policy
